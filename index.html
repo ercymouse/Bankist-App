@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bankist</title>
+    <link rel="icon" href="images/logo.png" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="output.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-gray-200">
+    <div class="w-full h-full">
+      <div
+        class="nav flex justify-around max-w-9xl h-20 mx-auto items-center m-4 max-sm:flex-col max-sm:gap-2 max-sm:mt-10"
+      >
+        <p class="message_hi text-xl text-gray-500">Log in to get started</p>
+
+        <img src="images/logo.png" alt="" class="w-15 h-15" />
+
+        <form action="" class="flex items-center gap-4">
+          <input
+            type="text"
+            placeholder="user"
+            class="user_input h-5 w-20 bg-white px-4 py-4 rounded-4xl focus:outline-none text-gray-800 focus:border-2 focus:border-gray-300 transition duration-700"
+          />
+          <input
+            type="PIN"
+            placeholder="PIN"
+            class="pin_input h-5 w-20 bg-white px-4 py-4 rounded-4xl focus:outline-none text-gray-800 focus:border-2 focus:border-gray-300 transition duration-700"
+          />
+          <button
+            class="loginbtn bg-gray-300 hover:bg-gray-400 px-4 py-2 rounded-4xl cursor-pointer"
+          >
+            Log in
+          </button>
+        </form>
+      </div>
+      <div
+        class="app opacity-0 max-w-9xl mx-auto mt-14 max-sm:mt-20 transition duration-700"
+      >
+        <div class="head1 flex justify-around">
+          <div class="element1">
+            <p class="text-xl">Current balance</p>
+            <p class="text-gray-500">
+              As of
+              <span class="history text-gray-500"> 11/09/2025, 17:33</span>
+            </p>
+          </div>
+          <div class="earn text-4xl">25 952,59 €</div>
+        </div>
+        <div
+          class="head2 max-w-9xl mx-auto justify-center gap-16 flex mt-14 max-lg:flex-col max-lg:px-4"
+        >
+          <div
+            class="section1 max-h-[400px] min-h-[440px] min-w-[500px] bg-white rounded-xl overflow-y-auto overflow-x-scroll max-sm:min-w-[200px]"
+          >
+            <div
+              class="list flex justify-between gap-8 border-b border-gray-200 px-8 py-5"
+            >
+              <div class="sec1 flex gap-8">
+                <p
+                  class="deposit_or_with bg-green-400 rounded-2xl text-xs text-center text-white font-bold px-2 py-1"
+                >
+                  8 DEPOSIT
+                </p>
+                <p class="history_earn text-xs text-gray-600 font-bold">
+                  12/03/2020
+                </p>
+              </div>
+              <div class="sec2">
+                <p class="earn_now">1300,00 €</p>
+              </div>
+            </div>
+          </div>
+          <div class="section2 flex flex-col gap-4">
+            <div class="car_1 bg-yellow-400 px-8 rounded-xl py-8 flex flex-col">
+              <p class="font-bold">Transfer money</p>
+              <div
+                class="foot_1 flex mx-auto text-center items-center justify-center gap-4 mt-4"
+              >
+                <form action="" class="flex gap-3">
+                  <input
+                    type="text"
+                    placeholder="Transfer to"
+                    class="transfer_input h-5 w-30 bg-white px-4 py-4 rounded-xl focus:outline-none text-gray-800 transition duration-700"
+                  />
+
+                  <input
+                    type="number"
+                    placeholder="Amount"
+                    class="transfer_amount_input h-5 w-30 bg-white px-4 py-4 rounded-xl focus:outline-none text-gray-800 transition duration-700"
+                  />
+
+                  <button
+                    class="transferbtn bg-white hover:bg-gray-100 px-4 py-2 rounded-xl cursor-pointer flex justify-center items-center"
+                  >
+                    <i class="fa-solid fa-arrow-right-long text-black"></i>
+                  </button>
+                </form>
+              </div>
+            </div>
+            <div class="car_2 bg-green-500 px-8 rounded-xl py-8 flex flex-col">
+              <p class="font-bold">Request loan</p>
+              <div class="foot_1 flex gap-4 mt-4 justify-start items-start">
+                <form action="" class="flex gap-3">
+                  <input
+                    type="number"
+                    placeholder="Amount"
+                    class="request_amount_input h-5 w-30 bg-white px-4 py-4 rounded-xl focus:outline-none text-gray-800 transition duration-700"
+                  />
+
+                  <button
+                    class="requestbtn bg-white hover:bg-gray-100 px-4 py-2 rounded-xl cursor-pointer flex"
+                  >
+                    <i class="fa-solid fa-arrow-right-long text-black"></i>
+                  </button>
+                </form>
+              </div>
+            </div>
+            <div class="car_3 bg-red-600 px-8 rounded-xl py-8 flex flex-col">
+              <p class="font-bold">Close account</p>
+              <div
+                class="foot_1 flex mx-auto text-center items-center justify-center gap-4 mt-4"
+              >
+                <form action="" class="flex gap-3">
+                  <input
+                    type="text"
+                    placeholder="user"
+                    class="close_user_input h-5 w-30 bg-white px-4 py-4 rounded-xl focus:outline-none text-gray-800 transition duration-700"
+                  />
+
+                  <input
+                    type="password"
+                    placeholder="PIN"
+                    class="close_pin_input h-5 w-30 bg-white px-4 py-4 rounded-xl focus:outline-none text-gray-800 transition duration-700"
+                  />
+
+                  <button
+                    class="closebtn bg-white hover:bg-gray-100 px-4 py-2 rounded-xl cursor-pointer flex justify-center items-center"
+                  >
+                    <i class="fa-solid fa-arrow-right-long text-black"></i>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="head3 flex max-w-6xl justify-around mx-auto p-6 max-lg:flex-col max-lg:gap-4 max-lg:text-center"
+        >
+          <div class="right flex gap-8">
+            <p class="text-xl">
+              IN
+              <span class="in text-green-500 text-xl"> 27 035,20 €</span>
+            </p>
+            <p class="text-xl">
+              OUT
+              <span class="out text-red-500 text-xl"> 1082,61 € </span>
+            </p>
+            <p class="text-xl">
+              INTEREST
+              <span class="interest text-green-500 text-2xl"> 323,46 € </span>
+            </p>
+            <button class="sortBtn cursor-pointer">
+              <i class="fa-solid fa-arrow-down"></i> SORT
+            </button>
+          </div>
+          <div class="let">
+            <p>You will be logged out in <span class="counter font-bold">09:00</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="message1 opacity-0 fixed flex gap-2 top-40 left-1/2 transform -translate-x-1/2 bg-red-500 text-white px-6 py-3 rounded-lg shadow-md text-sm font-medium transition duration-700"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        class="h-5 w-5 text-white"
+        viewBox="0 0 20 20"
+        fill="currentColor"
+      >
+        <path
+          fill-rule="evenodd"
+          d="M10 18a8 8 0 100-16 8 8 0 000 16zm-1-5h2v2h-2v-2zm0-8h2v6h-2V5z"
+          clip-rule="evenodd"
+        />
+      </svg>
+
+      <span>Invalid username or password</span>
+    </div>
+    <div
+      class="message2 opacity-0 fixed flex gap-2 top-40 left-1/2 transform -translate-x-1/2 bg-red-500 text-white px-6 py-3 rounded-lg shadow-md text-sm font-medium transition duration-700"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        class="h-5 w-5 text-white"
+        viewBox="0 0 20 20"
+        fill="currentColor"
+      >
+        <path
+          fill-rule="evenodd"
+          d="M10 18a8 8 0 100-16 8 8 0 000 16zm-1-5h2v2h-2v-2zm0-8h2v6h-2V5z"
+          clip-rule="evenodd"
+        />
+      </svg>
+
+      <span>Invalid username or amount</span>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
+<!-- 
+user_input
+pin_input
+loginbtn
+history
+earn
+message_hi
+transferbtn
+requestbtn
+closebtn
+transfer_input
+transfer_amount_input
+request_amount_input
+close_user_input
+close_pin_input
+deposit_or_with
+history_earn
+earn_now
+in
+out
+interest
+sortBtn
+counter
+list
+-->
