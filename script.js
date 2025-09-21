@@ -267,6 +267,8 @@ closeBtn.addEventListener("click", (e) => {
     accounts.splice(index, 1);
     app.classList.add("opacity-0");
     closeUserInput.value = closePinInput.value = "";
+    messageHi.textContent = "Log in to get started";
+
   }
 });
 // 9 sort
@@ -276,3 +278,4 @@ sortBtn.addEventListener("click", (e) => {
   displayMovements(currentAccount, !sorted);
   sorted = !sorted;
 });
+
